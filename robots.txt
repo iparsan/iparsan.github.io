@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://iparsan.qd.je/sitemap.xml
